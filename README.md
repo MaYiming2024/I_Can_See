@@ -5,7 +5,7 @@
 
 ## 下载与使用
 
-直接下载 `ICS_GUI.exe` 或 `ICS_CLI.exe`，双击即可运行，无需安装 Python。（https://github.com/MaYiming2024/I_Can_See/tags）
+直接下载 `ICS_GUI.exe`，双击即可运行，无需安装 Python。（https://github.com/MaYiming2024/I_Can_See/tags）
 
 ## 许可证
 
